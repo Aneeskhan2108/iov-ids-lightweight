@@ -1,0 +1,92 @@
+{
+ "config": {
+  "csv": "data/veremi_extension.csv",
+  "keep_labels": [
+   "normal",
+   "cam_tampering",
+   "sybil"
+  ],
+  "vehicles_per_class": 900,
+  "plaus": {
+   "speed_max_ms": 40.0,
+   "accel_max_mss": 8.0,
+   "pos_jump_max_m": 50.0
+  },
+  "spatial_bin_m": 300.0,
+  "test_size": 0.2,
+  "rf_grid": {
+   "n_estimators": [
+    100,
+    150
+   ],
+   "max_depth": [
+    18,
+    24
+   ],
+   "max_features": [
+    0.5,
+    0.7
+   ],
+   "min_samples_leaf": [
+    2,
+    3
+   ]
+  },
+  "RETUNE": true,
+  "dt": {
+   "max_depth": 16,
+   "min_samples_leaf": 3,
+   "min_samples_split": 10
+  },
+  "knn": {
+   "n_neighbors": 11,
+   "weights": "distance"
+  },
+  "xgb": {
+   "n_estimators": 300,
+   "max_depth": 8,
+   "learning_rate": 0.1,
+   "subsample": 0.8,
+   "colsample_bytree": 0.8
+  },
+  "latency_budget_ms": 50.0,
+  "latency_n": 2000,
+  "latency_warmup": 200,
+  "SEEDS": [
+   42,
+   7,
+   123,
+   2024,
+   99
+  ],
+  "stream_key": "pseudo_id",
+  "neighbor_slice_s": 1.0,
+  "wrap_heading": true,
+  "RF_DEFAULT": {
+   "max_depth": 24,
+   "max_features": 0.7,
+   "min_samples_leaf": 2,
+   "n_estimators": 150
+  }
+ },
+ "hardware": {
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 69 Stepping 1, GenuineIntel",
+  "machine": "AMD64",
+  "logical_cpus": 4,
+  "python": "3.12.4",
+  "numpy": "1.26.4",
+  "pandas": "2.2.2",
+  "scikit-learn": "1.4.2",
+  "xgboost": "3.4.1",
+  "physical_cores": 2,
+  "ram_gb": 7.9,
+  "cpu_max_mhz": 2401.0
+ },
+ "rf_best": {
+  "max_depth": 18,
+  "max_features": 0.5,
+  "min_samples_leaf": 3,
+  "n_estimators": 100
+ }
+}

@@ -1,0 +1,8 @@
+,acc,acc,macro_f1,macro_f1
+,mean,std,mean,std
+Model,,,,
+Decision Tree,0.9334,0.0039,0.9166,0.0046
+KNN,0.9211,0.0057,0.9023,0.0055
+Naive Bayes,0.8185,0.0126,0.746,0.0092
+Random Forest,0.9388,0.0044,0.9237,0.0048
+XGBoost,0.9417,0.004,0.927,0.0044

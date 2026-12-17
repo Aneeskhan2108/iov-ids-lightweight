@@ -1,0 +1,4 @@
+,pred Normal,pred CAM Tampering,pred Sybil
+true Normal,18013,113,400
+true CAM Tampering,3820,15845,254
+true Sybil,4998,306,38489

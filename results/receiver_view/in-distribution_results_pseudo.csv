@@ -1,0 +1,6 @@
+Model,accuracy,macro_f1,weighted_f1,precision_m,recall_m
+Decision Tree,0.868,0.8533,0.8739,0.8612,0.8708
+Random Forest,0.8766,0.8629,0.8825,0.8754,0.8797
+XGBoost,0.8797,0.8661,0.8853,0.8763,0.8822
+KNN,0.8427,0.8232,0.8466,0.839,0.8309
+Naive Bayes,0.5325,0.5222,0.5357,0.6418,0.5966

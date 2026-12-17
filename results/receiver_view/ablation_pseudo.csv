@@ -1,0 +1,7 @@
+features,Model,in_dist_macro_f1
+all 17 features,Decision Tree,0.8533
+all 17 features,XGBoost,0.8661
+without delta_time,Decision Tree,0.8489
+without delta_time,XGBoost,0.8645
+without delta_time and everything derived from it,Decision Tree,0.8418
+without delta_time and everything derived from it,XGBoost,0.8578

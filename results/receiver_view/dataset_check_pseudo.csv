@@ -1,0 +1,4 @@
+,vehicles,pseudonyms,rows,median_delta_time_s,p10_delta_time_s,mean_neighbor_count
+Normal,900.0,900.0,100310.0,1.0,1.0,4.34
+CAM Tampering,900.0,900.0,100487.0,1.0,1.0,3.48
+Sybil,900.0,56718.0,217219.0,1.0,0.667,4.99

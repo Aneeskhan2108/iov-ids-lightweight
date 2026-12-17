@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or these result files, please cite the article below."
+title: "Code and results: Lightweight detection of Sybil and CAM tampering attacks in the Internet of Vehicles"
+type: software
+authors:
+  - family-names: Khan
+    given-names: Anees
+    affiliation: "Institute of Management Sciences (IMSciences), Peshawar, Pakistan"
+  - family-names: Khattak
+    given-names: Ayesha
+    affiliation: "Institute of Management Sciences (IMSciences), Peshawar, Pakistan"
+  - family-names: Afridi
+    given-names: Ahmad Hassan
+    affiliation: "Institute of Management Sciences (IMSciences), Peshawar, Pakistan"
+  - family-names: Ramzan
+    given-names: Muhammad
+date-released: 2026-12-17

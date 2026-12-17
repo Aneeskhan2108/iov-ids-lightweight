@@ -1,0 +1,9 @@
+Model,threads,median_ms,p95_ms,p99_ms,p99_under_50ms
+Decision Tree,as trained,0.296,0.428,0.48,True
+Random Forest,n_jobs=1,7.294,10.773,15.237,True
+Random Forest,as trained,39.854,45.545,57.139,False
+XGBoost,n_jobs=1,2.218,2.978,3.755,True
+XGBoost,as trained,3.638,4.712,5.86,True
+KNN,n_jobs=1,17.867,25.007,34.86,True
+KNN,as trained,17.7,25.725,38.711,True
+Naive Bayes,as trained,0.281,0.657,0.74,True
